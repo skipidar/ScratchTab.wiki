@@ -11,11 +11,11 @@ Created during a diploma thesis.
 
 
 
-** The design and development process is described in my diploma thesis, which is available here as a PDF: ** 
+*The design and development process is described in my diploma thesis, which is available here as a PDF: *
 [[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab%20diploma%20thesis.pdf?raw=true][PDF]]
 
 
-The prototype is available as an apk package:** 
+*The prototype is available as an apk package:* 
 [[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab.apk?raw=true][APK]]
 
 
