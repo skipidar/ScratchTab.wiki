@@ -9,8 +9,6 @@ Created during a diploma thesis.
   * *Tested on hardware:* Motorola Xoom tablet
 
 
-
-
 *The design and development process is described in my diploma thesis, which is available here as a PDF:*
 [[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab%20diploma%20thesis.pdf?raw=true][PDF]]
 
@@ -73,3 +71,7 @@ in the combination which is depicted on figure.
 This video demostrates a user, working with the tablet-development-environment prototype:
 
 <wiki:video  width="853" height="480" url="http://www.youtube.com/watch?v=M-B_Zv7FATc"/>
+
+
+[![How to use](http://img.youtube.com/vi/M-B_Zv7FATc/0.jpg)](http://www.youtube.com/watch?v=M-B_Zv7FATc)
+
