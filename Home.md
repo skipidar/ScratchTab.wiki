@@ -69,4 +69,5 @@ in the combination which is depicted on figure.
 
 
 This video demostrates a user, working with the tablet-development-environment prototype:
+
 [![How to use](http://img.youtube.com/vi/M-B_Zv7FATc/0.jpg)](http://www.youtube.com/watch?v=M-B_Zv7FATc)
