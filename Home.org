@@ -4,9 +4,9 @@ A development environment prototype for Android tablets.
 Created during a diploma thesis.
 * 
 
-  * **Operating System:** Android
-  * **Minimum OS Version:** 3.3
-  * **Tested on hardware:** Motorola Xoom tablet
+  * *Operating System:* Android
+  * *Minimum OS Version:* 3.3
+  * *Tested on hardware:* Motorola Xoom tablet
 
 
 
