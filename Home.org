@@ -67,7 +67,7 @@ Lego NXT is a robotic kit. It’s components are:
   * Sound, touch, light and ultrasonic sensors. Within the framework of this project the upper components were used
 in the combination which is depicted on figure.
 
-[https://raw.githubusercontent.com/skipidar/ScratchTab/master/WikiResources/nxtRobot.jpg]
+[[https://raw.githubusercontent.com/skipidar/ScratchTab/master/WikiResources/nxtRobot.jpg]]
 
 
 This video demostrates a user, working with the tablet-development-environment prototype:
