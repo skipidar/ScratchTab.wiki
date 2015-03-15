@@ -1,20 +1,19 @@
+
 # About this project
 
 A development environment prototype for Android tablets. 
 Created during a diploma thesis.
-* 
 
-  * *Operating System:* Android
-  * *Minimum OS Version:* 3.3
-  * *Tested on hardware:* Motorola Xoom tablet
-
-
-*The design and development process is described in my diploma thesis, which is available here as a PDF:*
-[[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab%20diploma%20thesis.pdf?raw=true][PDF]]
+  * **Operating System:** Android
+  * **Minimum OS Version:** 3.3
+  * **Tested on hardware:** Motorola Xoom tablet
 
 
-*The prototype is available as an apk package:* 
-[[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab.apk?raw=true][APK]]
+| Ressource       | Link           | 
+| ------------- |:-------------:|
+| The design and development process is described in my diploma thesis, which is available here as a PDF|[PDF](https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab%20diploma%20thesis.pdf?raw=true)|
+| The prototype is available as an apk package     | [APK](https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab.apk?raw=true)|
+
 
 
 The aim of this work was to examine the question of whether the block programming 
@@ -50,10 +49,11 @@ the aim of supporting the ScratchTab developer in designing new
 programming blocks which can then be combined by ScratchTab
 users to new scripts. To define a new block one must define
 
- # How the block should look like.
- # What command should be represented by the block.
 
-** Lego NXT Robot 
+*  How the block should look like.
+*  What command should be represented by the block.
+
+# Lego NXT Robot 
 The ability of controlling the Lego NXT robot was added to
 ScratchTab in order of giving a playful and vivid task to the
 ScratchTab programmers. In ScratchTab there are several Blocks
@@ -69,15 +69,4 @@ in the combination which is depicted on figure.
 
 
 This video demostrates a user, working with the tablet-development-environment prototype:
-
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=M-B_Zv7FATc
-" target="_blank"><img src="http://img.youtube.com/vi/M-B_Zv7FATc/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
-
-<wiki:video  width="853" height="480" url="http://www.youtube.com/watch?v=M-B_Zv7FATc"/>
-
-
 [![How to use](http://img.youtube.com/vi/M-B_Zv7FATc/0.jpg)](http://www.youtube.com/watch?v=M-B_Zv7FATc)
-
-
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/M-B_Zv7FATc/0.jpg)](http://www.youtube.com/watch?v=M-B_Zv7FATc)
