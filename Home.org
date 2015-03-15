@@ -1,14 +1,22 @@
-== About this project ==
+# About this project
 
 A development environment prototype for Android tablets. 
 Created during a diploma thesis.
+* 
 
-  * *Operating System:* Android
-  * *Minimum OS Version:* 3.3
-  * *Tested on hardware:* Motorola Xoom tablet
+  * **Operating System:** Android
+  * **Minimum OS Version:** 3.3
+  * **Tested on hardware:** Motorola Xoom tablet
 
-|| The design and development process is described in my diploma thesis, which is available here as a PDF: || <a href="https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab%20diploma%20thesis.pdf?raw=true">PDF</a>||
-|| The prototype is available as an apk package: || <a href="https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab.apk?raw=true">APK package</a> ||
+
+
+
+** The design and development process is described in my diploma thesis, which is available here as a PDF: ** 
+[[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab%20diploma%20thesis.pdf?raw=true][PDF]]
+
+
+The prototype is available as an apk package:** 
+[[https://github.com/skipidar/ScratchTab/blob/master/WikiResources/ScratchTab.apk?raw=true][APK]]
 
 
 The aim of this work was to examine the question of whether the block programming 
@@ -35,7 +43,8 @@ as exciting during the final user study.
 
 On the picture there is the prototype GUI. The colors were chosen randomly and temporary, but there's nothing so permanent as temporary :)
 
-https://raw.githubusercontent.com/skipidar/ScratchTab/master/WikiResources/gui.jpg
+[[https://raw.githubusercontent.com/skipidar/ScratchTab/master/WikiResources/gui.jpg]]
+
 
 <h2>This project as a framework</h2>
 The whole ScratchTab application has become a framework with
@@ -46,7 +55,7 @@ users to new scripts. To define a new block one must define
  # How the block should look like.
  # What command should be represented by the block.
 
-== Lego NXT Robot ==
+** Lego NXT Robot 
 The ability of controlling the Lego NXT robot was added to
 ScratchTab in order of giving a playful and vivid task to the
 ScratchTab programmers. In ScratchTab there are several Blocks
@@ -58,7 +67,7 @@ Lego NXT is a robotic kit. It’s components are:
   * Sound, touch, light and ultrasonic sensors. Within the framework of this project the upper components were used
 in the combination which is depicted on figure.
 
-https://raw.githubusercontent.com/skipidar/ScratchTab/master/WikiResources/nxtRobot.jpg
+[https://raw.githubusercontent.com/skipidar/ScratchTab/master/WikiResources/nxtRobot.jpg]
 
 
 This video demostrates a user, working with the tablet-development-environment prototype:
