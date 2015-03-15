@@ -70,6 +70,10 @@ in the combination which is depicted on figure.
 
 This video demostrates a user, working with the tablet-development-environment prototype:
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=M-B_Zv7FATc
+" target="_blank"><img src="http://img.youtube.com/vi/M-B_Zv7FATc/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
 <wiki:video  width="853" height="480" url="http://www.youtube.com/watch?v=M-B_Zv7FATc"/>
 
 
